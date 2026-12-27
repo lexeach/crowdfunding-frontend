@@ -95,7 +95,7 @@
 //     const query = new URLSearchParams(window.location.search);
 //     const razorpayPaymentId = query.get("razorpay_payment_id");
 //     const razorpayStatus = query.get("razorpay_payment_link_status");
-    const razorpayPaymentLinkId = query.get("razorpay_payment_link_id");
+//     const razorpayPaymentLinkId = query.get("razorpay_payment_link_id");
 
 //     if (razorpayPaymentId) {
 //       // Clean up the URL to only show the parameters we want
