@@ -12,7 +12,7 @@ const SendPowerModel = ({
   const Theme = useSelector((state) => state.doWin.Theme);
   const logindata = useSelector((state) => state.doWin.userLoginData);
   const usertoken = logindata?.token;
-  const BaseURI = process.env.REACT_APP_API_BASE_URI;
+  const BaseURI = (process.env.REACT_APP_API_BASE_URI || process.env.REACT_APP_API_URL);
   const dispatch = useDispatch();
   const endName =
     isCondition === 0 ? "transfer-power" : "transfer-power-partener";

@@ -12,7 +12,7 @@ import {
   setuserLoginData,
   setuserrefferalCode,
 } from "../../../Redux/DoWinSlice";
-const BaseURI = process.env.REACT_APP_API_BASE_URI;
+const BaseURI = (process.env.REACT_APP_API_BASE_URI || process.env.REACT_APP_API_URL);
 //----------------------------
 export const authenticateApi = async (usertoken, dispatch, navigate) => {
   try {

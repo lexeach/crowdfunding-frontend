@@ -20,7 +20,7 @@ const OTP = () => {
   const [userID, setuserID] = useState(null);
   const [userToken, setuserToken] = useState(null);
   const navigation = useNavigate();
-  const BaseURI = process.env.REACT_APP_API_BASE_URI;
+  const BaseURI = (process.env.REACT_APP_API_BASE_URI || process.env.REACT_APP_API_URL);
   const [OTP, setOTP] = useState(null);
   const otpLength = OTP ? OTP.length : 0;
   const dispatch = useDispatch();

@@ -25,7 +25,7 @@ const PartnerRefarralTable = () => {
     ? searchPartners
     : ApiAllData?.data?.partner_user || [];
   const logindata = useSelector((state) => state.doWin.userLoginData);
-  const BaseURI = process.env.REACT_APP_API_BASE_URI;
+  const BaseURI = (process.env.REACT_APP_API_BASE_URI || process.env.REACT_APP_API_URL);
   const dispatch = useDispatch();
   const usertoken = logindata?.token;
   const [currentPage, setCurrentPage] = useState(1);

@@ -5,7 +5,7 @@ import axios from "axios";
 import LoaderTwo from "../../loader/LoaderTwo";
 
 const ContactPromptly = () => {
-  const BaseURI = process.env.REACT_APP_API_BASE_URI;
+  const BaseURI = (process.env.REACT_APP_API_BASE_URI || process.env.REACT_APP_API_URL);
   const [formData, setFormData] = useState({
     name: "",
     email: "",

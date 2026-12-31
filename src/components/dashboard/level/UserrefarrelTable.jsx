@@ -19,7 +19,7 @@ const UserrefarrelTable = () => {
     ? searchsponser
     : ApiAllData?.data?.reffereral_user || [];
   const logindata = useSelector((state) => state.doWin.userLoginData);
-  const BaseURI = process.env.REACT_APP_API_BASE_URI;
+  const BaseURI = (process.env.REACT_APP_API_BASE_URI || process.env.REACT_APP_API_URL);
   const usertoken = logindata?.token;
   const PageTheme = useSelector((state) => state.doWin.PageTheme);
   const Theme = useSelector((state) => state.doWin.Theme);

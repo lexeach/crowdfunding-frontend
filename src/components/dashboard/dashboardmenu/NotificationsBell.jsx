@@ -12,7 +12,7 @@ import {
 import Badge from "@mui/material/Badge";
 
 const NotificationsBell = () => {
-  const BaseURI = process.env.REACT_APP_API_BASE_URI;
+  const BaseURI = (process.env.REACT_APP_API_BASE_URI || process.env.REACT_APP_API_URL);
   const userToken = useSelector((state) => state.doWin.userLoginData);
   const isuserIsLogin = useSelector((state) => state.doWin.userIsLogin);
   const setusertoken = userToken?.token;

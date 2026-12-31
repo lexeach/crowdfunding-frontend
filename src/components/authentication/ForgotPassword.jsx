@@ -8,7 +8,7 @@ import { toastmsg } from "../dashboard/GlobalApi/Global";
 
 const ForgotPassword = () => {
   const [userId, setuserId] = useState(null);
-  const BaseURI = process.env.REACT_APP_API_BASE_URI;
+  const BaseURI = (process.env.REACT_APP_API_BASE_URI || process.env.REACT_APP_API_URL);
   const [isLoader, setisLoader] = useState(false);
   const navigation = useNavigate();
   const handleOnchange = (e) => {

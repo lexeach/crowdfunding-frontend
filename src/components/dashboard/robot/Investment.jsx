@@ -12,7 +12,7 @@ import axios from "axios";
 import CustompageHeader from "../../custome/CustompageHeader";
 
 const Investment = () => {
-  const BaseURI = process.env.REACT_APP_API_BASE_URI;
+  const BaseURI = (process.env.REACT_APP_API_BASE_URI || process.env.REACT_APP_API_URL);
   const [isLoader, setisLoader] = useState(false);
   const userToken = useSelector((state) => state.doWin.userLoginData);
   const setusertoken = userToken?.token;

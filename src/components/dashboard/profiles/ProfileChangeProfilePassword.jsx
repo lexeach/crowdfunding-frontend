@@ -15,7 +15,7 @@
 // import { validateFieldGlobalFun } from "../GlobalApi/FormValidation";
 
 // const ProfileChangeProfilePassword = () => {
-//   const BaseURI = process.env.REACT_APP_API_BASE_URI;
+//   const BaseURI = (process.env.REACT_APP_API_BASE_URI || process.env.REACT_APP_API_URL);
 //   const ApiAllData = useSelector((state) => state.doWin.ApiAllData);
 //   const userdata = ApiAllData?.data;
 //   const userselfie = ApiAllData?.data?.selfie;
@@ -928,7 +928,7 @@ import { FaCheckCircle } from "react-icons/fa";
 import StateDistrictSelector from "../../stateDistrict/StateDistrictSelector";
 
 const ProfileChangeProfilePassword = () => {
-  const BaseURI = process.env.REACT_APP_API_BASE_URI;
+  const BaseURI = (process.env.REACT_APP_API_BASE_URI || process.env.REACT_APP_API_URL);
   const ApiAllData = useSelector((state) => state.doWin.ApiAllData);
   const userdata = ApiAllData?.data;
   const userselfie = ApiAllData?.data?.selfie;

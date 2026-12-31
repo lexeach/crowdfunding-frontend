@@ -12,7 +12,7 @@ const Registration = () => {
   const countries = useSelector((state) => state.doWin.countries);
   const [selectedCountryCode, setSelectedCountryCode] = useState(countries[0]);
   //--------------------------------------------------
-  const BaseURI = process.env.REACT_APP_API_BASE_URI;
+  const BaseURI = (process.env.REACT_APP_API_BASE_URI || process.env.REACT_APP_API_URL);
   const dispatch = useDispatch();
   const navigation = useNavigate();
   const location = useLocation();

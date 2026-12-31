@@ -15,7 +15,7 @@ import LoaderTwo from "../../loader/LoaderTwo";
 import axios from "axios";
 
 const WithdrawalAmount = () => {
-  const BaseURI = process.env.REACT_APP_API_BASE_URI;
+  const BaseURI = (process.env.REACT_APP_API_BASE_URI || process.env.REACT_APP_API_URL);
   const ApiAllData = useSelector((state) => state.doWin.ApiAllData);
   const userBankdetails = ApiAllData?.data?.user_account;
   const pan_no=userBankdetails[0]?.pan_no ?? ""

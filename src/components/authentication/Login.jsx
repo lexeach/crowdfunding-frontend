@@ -10,7 +10,7 @@ import { toastmsg } from "../dashboard/GlobalApi/Global";
 import logo  from '../../assets/logo/dowin.png'
 
 const Login = () => {
-  const BaseURI = process.env.REACT_APP_API_BASE_URI;
+  const BaseURI = (process.env.REACT_APP_API_BASE_URI || process.env.REACT_APP_API_URL);
   const navigation = useNavigate();
   const dispatch = useDispatch();
   const [isLoader, setisLoader] = useState(false);

@@ -83,7 +83,7 @@ const App = () => {
     </div>
   );
 
-  const BaseURI = process.env.REACT_APP_API_BASE_URI;
+  const BaseURI = (process.env.REACT_APP_API_BASE_URI || process.env.REACT_APP_API_URL);
   const handkeGetHisotry = async () => {
     try {
       const res = await axios.get(`${BaseURI}/website/static_data`);

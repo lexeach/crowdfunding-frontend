@@ -28,7 +28,7 @@ const PartnerLevel = () => {
   const IMGURI = process.env.REACT_APP_IMG_URI;
   const logindata = useSelector((state) => state.doWin.userLoginData);
   const usertoken = logindata?.token;
-  const BaseURI = process.env.REACT_APP_API_BASE_URI;
+  const BaseURI = (process.env.REACT_APP_API_BASE_URI || process.env.REACT_APP_API_URL);
 
   const authData = useSelector((state) => state.doWin.ApiAllData);
   const activeLevelData = authData?.data?.mergedPartnerLevels || [];

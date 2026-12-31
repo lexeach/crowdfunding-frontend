@@ -11,7 +11,7 @@ const UpdateForgotPassword = () => {
   const navigation = useNavigate();
   const location = useLocation();
   const userData = location.state?.userData;
-  const BaseURI = process.env.REACT_APP_API_BASE_URI;
+  const BaseURI = (process.env.REACT_APP_API_BASE_URI || process.env.REACT_APP_API_URL);
   const [isLoader, setisLoader] = useState(false);
   const [isPassword, setisPassword] = useState(false);
   const [isConPassword, setisConPassword] = useState(false);

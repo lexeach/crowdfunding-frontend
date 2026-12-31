@@ -53,7 +53,7 @@ const DashBoardHome = () => {
   const PageTheme = useSelector((state) => state.doWin.PageTheme);
   const dispatch = useDispatch();
   const [loader1, setloader1] = useState(false);
-  const BaseURI = process.env.REACT_APP_API_BASE_URI;
+  const BaseURI = (process.env.REACT_APP_API_BASE_URI || process.env.REACT_APP_API_URL);
 
   // const Is_Top_Approved = authData?.data?.is_top_approved === 2;
   // const is_examPassed = authData?.data?.is_examPassed === 0;

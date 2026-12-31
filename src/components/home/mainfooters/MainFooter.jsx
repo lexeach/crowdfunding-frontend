@@ -14,7 +14,7 @@ import axios from "axios";
 import { toastmsg } from "../../dashboard/GlobalApi/Global";
 
 const MainFooter = () => {
-  const BaseURI = process.env.REACT_APP_API_BASE_URI;
+  const BaseURI = (process.env.REACT_APP_API_BASE_URI || process.env.REACT_APP_API_URL);
   const [socialMediaData, setSocialMediaData] = useState(null);
   useEffect(() => {
     axios

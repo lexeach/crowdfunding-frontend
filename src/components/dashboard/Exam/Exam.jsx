@@ -23,7 +23,7 @@
 //   const Is_Top_Approved = authData?.data?.is_top_approved === 2;
 
 //   const usertoken = logindata?.token;
-//   const BaseURI = process.env.REACT_APP_API_BASE_URI;
+//   const BaseURI = (process.env.REACT_APP_API_BASE_URI || process.env.REACT_APP_API_URL);
 //   const Theme = useSelector((state) => state.doWin.Theme);
 //   const dispatch = useDispatch();
 //   const exam_passed = async () => {
@@ -552,7 +552,7 @@ const Exam = () => {
   const Is_Top_Approved = authData?.data?.is_top_approved === 2;
 
   const usertoken = logindata?.token;
-  const BaseURI = process.env.REACT_APP_API_BASE_URI;
+  const BaseURI = (process.env.REACT_APP_API_BASE_URI || process.env.REACT_APP_API_URL);
   const Theme = useSelector((state) => state.doWin.Theme);
   const dispatch = useDispatch();
   const exam_passed = async () => {

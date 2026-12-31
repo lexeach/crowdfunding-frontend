@@ -10,7 +10,7 @@
 // import { setshort_link } from "../../../Redux/DoWinSlice";
 
 // const PaymentCart = () => {
-//   const BaseURI = process.env.REACT_APP_API_BASE_URI;
+//   const BaseURI = (process.env.REACT_APP_API_BASE_URI || process.env.REACT_APP_API_URL);
 //   const Navigate = useNavigate();
 //   const dispatch = useDispatch();
 
@@ -223,7 +223,7 @@ import footerimg from "../../../assets/paymentcartimages/bg2.png";
 import { IoLogoFacebook, IoLogoInstagram, IoLogoYoutube } from "react-icons/io";
 
 const PaymentCart = () => {
-  const BaseURI = process.env.REACT_APP_API_BASE_URI;
+  const BaseURI = (process.env.REACT_APP_API_BASE_URI || process.env.REACT_APP_API_URL);
   const Navigate = useNavigate();
   const dispatch = useDispatch();
 
